@@ -1,9 +1,7 @@
 # CineVerse | Premium Movie Experience
-
-*(Note: You can replace this banner with a screenshot of your actual application)*
 **Live Links:**
 - 🌐 **[Live Demo on GitHub Pages](https://lomashsrivastava.github.io/Cinerverse-Movies/)**
-- 🚀 **[Live Demo on Netlify](https://cineversemovies2026.netlify.app/)** *(Update this link after Netlify deployment)*
+- 🚀 **[Live Demo on Netlify](https://cineversemovies2026.netlify.app/)
 
 ## 🎬 Overview
 **CineVerse** is a cutting-edge movie exploration platform designed to provide an immersive and futuristic user experience. Built with a focus on high-end aesthetics, it features a stunning glassmorphism design, holographic elements, and fluid animations that bring the cinema experience to your screen.
