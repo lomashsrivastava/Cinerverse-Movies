@@ -82,3 +82,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 *Created with ❤️ by Lomash Srivastava*
 
 Designed And Developed By Lomash Srivastava
+
+
+![Stars](https://img.shields.io/github/stars/lomashsrivastava/=social)
+![Forks](https://img.shields.io/github/forks/lomashsrivastava/=social)
+
+
+## ?? Screenshots
+Add screenshots here (./screenshots folder)
+
