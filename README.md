@@ -80,3 +80,5 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 *Created with ❤️ by Lomash Srivastava*
+
+Designed And Developed By Lomash Srivastava
